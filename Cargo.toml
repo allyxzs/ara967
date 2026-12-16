@@ -1,0 +1,18 @@
+[package]
+name = "ara967"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 967 Ecossistemas em Dados — painel simulado e rotulado de indicadores fictícios de bacia, local, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara967"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara967"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
