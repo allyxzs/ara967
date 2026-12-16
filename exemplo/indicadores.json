@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "meses": 24,
+  "chuva_base_mm": 110,
+  "perda_cobertura_pct_ano": 2.5,
+  "aquecimento_c_ano": 0.4
+}
